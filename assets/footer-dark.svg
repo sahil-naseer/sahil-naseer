@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="104" viewBox="0 0 985 104" role="img" aria-label="Understand the problem, engineer the solution, integrate, deploy, improve">
+  <defs>
+    <linearGradient id="foot-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <clipPath id="foot-clip">
+      <rect x="0.5" y="0.5" width="984" height="103" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .motto { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; font-size: 13.5px; font-weight: 600; fill: #f8fafc; letter-spacing: 0.3px; }
+    .sep { fill: #38bdf8; }
+  </style>
+  <g clip-path="url(#foot-clip)">
+    <rect x="0.5" y="0.5" width="984" height="103" rx="14" fill="url(#foot-bg)"/>
+    <path d="M 0 68 C 164 42, 328 94, 492.5 68 C 657 42, 821 94, 985 68 C 1149 42, 1313 94, 1477.5 68 C 1642 42, 1806 94, 1970 68 L 1970 104 L 0 104 Z" fill="#38bdf8" fill-opacity="0.18">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-985 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 76 C 164 96, 328 54, 492.5 76 C 657 96, 821 54, 985 76 C 1149 96, 1313 54, 1477.5 76 C 1642 96, 1806 54, 1970 76 L 1970 104 L 0 104 Z" fill="#6366f1" fill-opacity="0.14">
+      <animateTransform attributeName="transform" type="translate" from="-985 0" to="0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <text x="492.5" y="50" text-anchor="middle" class="motto">Understand the problem <tspan class="sep">·</tspan> Engineer the solution <tspan class="sep">·</tspan> Integrate <tspan class="sep">·</tspan> Deploy <tspan class="sep">·</tspan> Improve</text>
+  </g>
+  <rect x="0.5" y="0.5" width="984" height="103" rx="14" fill="none" stroke="#1f2937" stroke-width="1"/>
+</svg>

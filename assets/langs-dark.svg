@@ -1,33 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="835" height="126" viewBox="0 0 835 126" role="img" aria-label="Top Languages across public repositories">
-  <style>
-    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #e6edf3; }
-    .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #8b949e; }
-    .leg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; }
-    .lname { fill: #e6edf3; font-weight: 600; }
-    .lpct { fill: #8b949e; }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" width="835" height="132" viewBox="0 0 835 132" role="img" aria-label="Top Languages across public repositories">
   <defs>
+    <linearGradient id="lang-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="bar-clip">
-      <rect x="30" y="56" width="775" height="12" rx="6"/>
+      <rect x="30" y="58" width="775" height="12" rx="6"/>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="834" height="125" rx="12" fill="#161b22" stroke="#30363d"/>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #f8fafc; }
+    .sub { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #64748b; }
+    .leg { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; }
+    .lname { fill: #f8fafc; font-weight: 600; }
+    .lpct { fill: #94a3b8; }
+    .sheen { animation: sweep 4.2s ease-in-out infinite; }
+    @keyframes sweep {
+      0% { transform: translateX(-180px); }
+      100% { transform: translateX(960px); }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="834" height="131" rx="14" fill="url(#lang-bg)" stroke="#1f2937" stroke-width="1"/>
   <text x="30" y="36" class="title">Top Languages</text>
   <text x="805" y="36" text-anchor="end" class="sub">Public Repositories</text>
-  <rect x="30" y="56" width="775" height="12" rx="6" fill="#21262d"/>
+  <rect x="30" y="58" width="775" height="12" rx="6" fill="#1e293b"/>
   <g clip-path="url(#bar-clip)">
-    <rect x="30.00" y="56" width="341.77" height="12" fill="#f1e05a"/>
-    <rect x="371.77" y="56" width="291.40" height="12" fill="#3178c6"/>
-    <rect x="663.17" y="56" width="134.08" height="12" fill="#3572A5"/>
-    <rect x="797.25" y="56" width="7.75" height="12" fill="#8b949e"/>
+    <rect x="30.00" y="58" width="341.77" height="12" fill="#f1e05a"/>
+    <rect x="371.77" y="58" width="291.40" height="12" fill="#3178c6"/>
+    <rect x="663.17" y="58" width="134.08" height="12" fill="#3572A5"/>
+    <rect x="797.25" y="58" width="7.75" height="12" fill="#94a3b8"/>
+    <rect class="sheen" x="0" y="58" width="160" height="12" fill="url(#shimmer)"/>
   </g>
-  <circle cx="35" cy="94" r="5" fill="#f1e05a"/>
-  <text x="46" y="98" class="leg"><tspan class="lname">JavaScript</tspan><tspan class="lpct"> 44.1%</tspan></text>
-  <circle cx="220" cy="94" r="5" fill="#3178c6"/>
-  <text x="231" y="98" class="leg"><tspan class="lname">TypeScript</tspan><tspan class="lpct"> 37.6%</tspan></text>
-  <circle cx="405" cy="94" r="5" fill="#3572A5"/>
-  <text x="416" y="98" class="leg"><tspan class="lname">Python</tspan><tspan class="lpct"> 17.3%</tspan></text>
-  <circle cx="590" cy="94" r="5" fill="#8b949e"/>
-  <text x="601" y="98" class="leg"><tspan class="lname">C</tspan><tspan class="lpct"> 1.0%</tspan></text>
+  <circle cx="35" cy="98" r="5" fill="#f1e05a"/>
+  <text x="46" y="102" class="leg"><tspan class="lname">JavaScript</tspan><tspan class="lpct"> 44.1%</tspan></text>
+  <circle cx="220" cy="98" r="5" fill="#3178c6"/>
+  <text x="231" y="102" class="leg"><tspan class="lname">TypeScript</tspan><tspan class="lpct"> 37.6%</tspan></text>
+  <circle cx="405" cy="98" r="5" fill="#3572A5"/>
+  <text x="416" y="102" class="leg"><tspan class="lname">Python</tspan><tspan class="lpct"> 17.3%</tspan></text>
+  <circle cx="590" cy="98" r="5" fill="#94a3b8"/>
+  <text x="601" y="102" class="leg"><tspan class="lname">C</tspan><tspan class="lpct"> 1.0%</tspan></text>
 </svg>
