@@ -24,7 +24,7 @@ Co-founder & technical lead at **[TAMYIZ](https://tamyiz.pages.dev)** based in S
 
 ### Selected Work
 
-- **[Eternal Polyclinic](https://github.com/sahil-naseer/eternal-polyclinic)** — [Live ↗](https://eternalpolyclinic.com)<br/>
+- **[Eternal Polyclinic](https://eternalpolyclinic.com)** — *Client deployment · Private codebase* · [Live ↗](https://eternalpolyclinic.com)<br/>
   Production clinic booking, reception, and lab report system with PBKDF2-authenticated staff portals and mobile-verified, expiring PDF report links.<br/>
   <sub>Next.js 16 · TypeScript · Tailwind CSS 4 · Cloudflare Pages Functions · D1 · KV</sub>
 
