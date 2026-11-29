@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="985" height="458" viewBox="0 0 985 458" role="img" aria-label="Sahil Naseer neofetch terminal card">
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="478" viewBox="0 0 985 478" role="img" aria-label="Sahil Naseer neofetch terminal card">
   <defs>
     <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0a0e17"/>
@@ -47,28 +47,28 @@
     }
   </style>
 
-  <rect x="0.5" y="0.5" width="984" height="457" rx="16" fill="url(#term-bg)" stroke="#1f2937" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="984" height="477" rx="16" fill="url(#term-bg)" stroke="#1f2937" stroke-width="1"/>
   <circle cx="26" cy="22" r="5.5" fill="#ff5f56"/>
   <circle cx="46" cy="22" r="5.5" fill="#ffbd2e"/>
   <circle cx="66" cy="22" r="5.5" fill="#27c93f"/>
   <text x="86" y="26.5" class="title">sahil@github: ~/README.md</text>
   <rect x="1" y="42" width="983" height="1.5" fill="url(#bar-shimmer)"/>
-  <line x1="275" y1="56" x2="275" y2="434" stroke="#1f2937" stroke-width="1"/>
+  <line x1="275" y1="56" x2="275" y2="454" stroke="#1f2937" stroke-width="1"/>
 
   <text class="ascii" fill="url(#ascii-grad)">
-      <tspan x="138" y="132" text-anchor="middle">███████╗ ███╗   ██╗</tspan>
-      <tspan x="138" y="153" text-anchor="middle">██╔════╝ ████╗  ██║</tspan>
-      <tspan x="138" y="174" text-anchor="middle">███████╗ ██╔██╗ ██║</tspan>
-      <tspan x="138" y="195" text-anchor="middle">╚════██║ ██║╚██╗██║</tspan>
-      <tspan x="138" y="216" text-anchor="middle">███████║ ██║ ╚████║</tspan>
-      <tspan x="138" y="237" text-anchor="middle">╚══════╝ ╚═╝  ╚═══╝</tspan>
+      <tspan x="138" y="138" text-anchor="middle">███████╗ ███╗   ██╗</tspan>
+      <tspan x="138" y="159" text-anchor="middle">██╔════╝ ████╗  ██║</tspan>
+      <tspan x="138" y="180" text-anchor="middle">███████╗ ██╔██╗ ██║</tspan>
+      <tspan x="138" y="201" text-anchor="middle">╚════██║ ██║╚██╗██║</tspan>
+      <tspan x="138" y="222" text-anchor="middle">███████║ ██║ ╚████║</tspan>
+      <tspan x="138" y="243" text-anchor="middle">╚══════╝ ╚═╝  ╚═══╝</tspan>
   </text>
-  <text x="138" y="278" text-anchor="middle" class="name">sahil naseer</text>
-  <text x="138" y="298" text-anchor="middle" class="sub">────────────────────</text>
-  <text x="138" y="320" text-anchor="middle" class="sub">Aspiring FDE</text>
-  <text x="138" y="342" text-anchor="middle" class="sub">Co-Founder @ TAMYIZ</text>
-  <circle class="dot-pulse" cx="62" cy="368" r="4" fill="#34d399"/>
-  <text x="72" y="372" class="online">online · Sopore, J&amp;K</text>
+  <text x="138" y="284" text-anchor="middle" class="name">sahil naseer</text>
+  <text x="138" y="304" text-anchor="middle" class="sub">────────────────────</text>
+  <text x="138" y="326" text-anchor="middle" class="sub">Aspiring FDE</text>
+  <text x="138" y="348" text-anchor="middle" class="sub">Co-Founder @ TAMYIZ</text>
+  <circle class="dot-pulse" cx="62" cy="374" r="4" fill="#34d399"/>
+  <text x="72" y="378" class="online">online · Sopore, J&amp;K</text>
 
   <g class="mono">
     <text x="298" y="68" class="heading">- sahil-naseer ───────────────────────────────────────────────────</text>
@@ -80,14 +80,15 @@
     <text x="298" y="190"><tspan class="muted">. </tspan><tspan class="key">Languages</tspan><tspan class="muted">: ... </tspan><tspan class="val">TypeScript, JavaScript, Python, SQL, C</tspan></text>
     <text x="298" y="210"><tspan class="muted">. </tspan><tspan class="key">Infra</tspan><tspan class="muted">: ....... </tspan><tspan class="val">Pages, Workers, D1, KV, Docker, Git</tspan></text>
     <text x="298" y="240" class="heading">- Contact ────────────────────────────────────────────────────────</text>
-    <text x="298" y="262"><tspan class="muted">. </tspan><tspan class="key">Website</tspan><tspan class="muted">: ..... </tspan><tspan class="val">tamyiz.pages.dev</tspan></text>
-    <text x="298" y="282"><tspan class="muted">. </tspan><tspan class="key">Clinic</tspan><tspan class="muted">: ...... </tspan><tspan class="val">eternalpolyclinic.com</tspan></text>
-    <text x="298" y="302"><tspan class="muted">. </tspan><tspan class="key">Email</tspan><tspan class="muted">: ....... </tspan><tspan class="val">tamyiz.co@gmail.com</tspan></text>
-    <text x="298" y="332" class="heading">- GitHub Stats ───────────────────────────────────────────────────</text>
-    <text x="298" y="354"><tspan class="muted">. </tspan><tspan class="key">Repos</tspan><tspan class="muted">: ....... </tspan><tspan class="val">6 public (9 total) · 3 stars</tspan></text>
-    <text x="298" y="374"><tspan class="muted">. </tspan><tspan class="key">Activity</tspan><tspan class="muted">: .... </tspan><tspan class="val">371 contributions · 331 commits · 32 PRs</tspan></text>
-    <text x="298" y="394"><tspan class="muted">. </tspan><tspan class="key">Top Langs</tspan><tspan class="muted">: ... </tspan><tspan class="val">JS 44.1% · TS 37.6% · Python 17.3% · C 1.0%</tspan></text>
-    <text x="298" y="432"><tspan class="prompt-user">sahil@github:~$</tspan><tspan class="prompt-cmd"> ./ship --env=production</tspan></text>
-    <rect class="cursor" x="632" y="419" width="8.5" height="16" rx="1.5"/>
+    <text x="298" y="262"><tspan class="muted">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="muted">: .... </tspan><tspan class="val">linkedin.com/in/sahil-naseer</tspan></text>
+    <text x="298" y="282"><tspan class="muted">. </tspan><tspan class="key">X</tspan><tspan class="muted">: ........... </tspan><tspan class="val">@sahilnaseer0123</tspan></text>
+    <text x="298" y="302"><tspan class="muted">. </tspan><tspan class="key">Website</tspan><tspan class="muted">: ..... </tspan><tspan class="val">tamyiz.pages.dev</tspan></text>
+    <text x="298" y="322"><tspan class="muted">. </tspan><tspan class="key">Email</tspan><tspan class="muted">: ....... </tspan><tspan class="val">sahilnaseer0123@gmail.com</tspan></text>
+    <text x="298" y="352" class="heading">- GitHub Stats ───────────────────────────────────────────────────</text>
+    <text x="298" y="374"><tspan class="muted">. </tspan><tspan class="key">Repos</tspan><tspan class="muted">: ....... </tspan><tspan class="val">6 public (9 total) · 3 stars</tspan></text>
+    <text x="298" y="394"><tspan class="muted">. </tspan><tspan class="key">Activity</tspan><tspan class="muted">: .... </tspan><tspan class="val">371 contributions · 331 commits · 32 PRs</tspan></text>
+    <text x="298" y="414"><tspan class="muted">. </tspan><tspan class="key">Top Langs</tspan><tspan class="muted">: ... </tspan><tspan class="val">JS 44.1% · TS 37.6% · Python 17.3% · C 1.0%</tspan></text>
+    <text x="298" y="444"><tspan class="prompt-user">sahil@github:~$</tspan><tspan class="prompt-cmd"> ./ship --env=production</tspan></text>
+    <rect class="cursor" x="632" y="431" width="8.5" height="16" rx="1.5"/>
   </g>
 </svg>

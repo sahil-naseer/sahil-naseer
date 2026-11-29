@@ -31,9 +31,11 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/sahil-naseer/"><img src="https://img.shields.io/badge/LinkedIn-sahil--naseer-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="https://x.com/sahilnaseer0123"><img src="https://img.shields.io/badge/X-@sahilnaseer0123-0f172a?style=for-the-badge&logo=x&logoColor=38bdf8" alt="X" /></a>
+  <a href="mailto:sahilnaseer0123@gmail.com"><img src="https://img.shields.io/badge/Email-sahilnaseer0123@gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email Sahil" /></a>
   <a href="https://tamyiz.pages.dev"><img src="https://img.shields.io/badge/TAMYIZ-tamyiz.pages.dev-0f172a?style=for-the-badge&logo=cloudflare&logoColor=38bdf8" alt="TAMYIZ Website" /></a>
   <a href="https://eternalpolyclinic.com"><img src="https://img.shields.io/badge/Clinic-eternalpolyclinic.com-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=38bdf8" alt="Eternal Polyclinic" /></a>
-  <a href="mailto:tamyiz.co@gmail.com"><img src="https://img.shields.io/badge/Email-tamyiz.co@gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email Sahil" /></a>
 </p>
 
 <br/>
@@ -53,7 +55,7 @@
 - 🔭 Building **AI agents**, client-facing web platforms, and edge-deployed backends
 - 🌱 Deepening **RAG**, **LangGraph**, **MCP**, **PostgreSQL**, **Docker**, and **Linux**
 - 💬 Ask me about **Next.js, TypeScript, Gemini API, Google ADK, FastAPI, and Cloudflare**
-- 📫 Reach me at **[tamyiz.co@gmail.com](mailto:tamyiz.co@gmail.com)** or visit **[tamyiz.pages.dev](https://tamyiz.pages.dev)**
+- 📫 Reach me at **[sahilnaseer0123@gmail.com](mailto:sahilnaseer0123@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/sahil-naseer/)** · **[X](https://x.com/sahilnaseer0123)**
 
 ---
 
@@ -74,13 +76,56 @@
 
 <h2 align="center">Selected Work</h2>
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| **[Eternal Polyclinic](https://github.com/sahil-naseer/eternal-polyclinic)** · [Live](https://eternalpolyclinic.com) | Booking, reception, and lab report system for a real clinic with role-based staff portals. | `Next.js` `TypeScript` `Cloudflare D1` `KV` |
-| **[TAMYIZ](https://github.com/sahil-naseer/tamyiz)** · [Live](https://tamyiz.pages.dev) | E-book store for a company I co-founded, with server-verified Razorpay payments and signed downloads. | `JavaScript` `Vite` `Cloudflare KV` `Razorpay` |
-| **[Khala AI Agents](https://github.com/sahil-naseer/khala-ai-agents)** · [Live](https://khala-ai-agents.pages.dev) | Embeddable AI support widget backed by client knowledge bases, live catalogues, and FAQ fallback. | `JavaScript` `Web Components` `Gemini API` `Cloudflare` |
-| **[TAMYIZ Multi-Agent](https://github.com/sahil-naseer/tamyiz-multi-agent-system)** | Multi-agent prototype exploring specialist routing, tenant isolation, human approvals, and usage tracking. | `Python` `FastAPI` `Google ADK` `SQLite` |
-| **[LeetCode in C](https://github.com/sahil-naseer/leetcode-c)** | 16 classic array and string problems solved in C, explained and tested. | `C` `Algorithms` |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/sahil-naseer/eternal-polyclinic">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-eternal-dark.svg" />
+          <img src="assets/project-eternal-light.svg" width="100%" alt="Eternal Polyclinic" />
+        </picture>
+      </a>
+      <br/>
+      <a href="https://github.com/sahil-naseer/eternal-polyclinic">Source</a> · <a href="https://eternalpolyclinic.com">Live App</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/sahil-naseer/tamyiz">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-tamyiz-dark.svg" />
+          <img src="assets/project-tamyiz-light.svg" width="100%" alt="TAMYIZ" />
+        </picture>
+      </a>
+      <br/>
+      <a href="https://github.com/sahil-naseer/tamyiz">Source</a> · <a href="https://tamyiz.pages.dev">Live Store</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/sahil-naseer/khala-ai-agents">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-khala-dark.svg" />
+          <img src="assets/project-khala-light.svg" width="100%" alt="Khala AI Agents" />
+        </picture>
+      </a>
+      <br/>
+      <a href="https://github.com/sahil-naseer/khala-ai-agents">Source</a> · <a href="https://khala-ai-agents.pages.dev">Live Demo</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/sahil-naseer/tamyiz-multi-agent-system">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/project-agents-dark.svg" />
+          <img src="assets/project-agents-light.svg" width="100%" alt="TAMYIZ Multi-Agent System" />
+        </picture>
+      </a>
+      <br/>
+      <a href="https://github.com/sahil-naseer/tamyiz-multi-agent-system">Source &amp; Architecture</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>Systems &amp; DSA:</b> <a href="https://github.com/sahil-naseer/leetcode-c">LeetCode in C</a> — 16 classic array &amp; string algorithms in readable C11, explained with Big-O complexity and tested.
+</p>
 
 ---
 
@@ -139,6 +184,6 @@
 
 <br/><br/>
 
-[TAMYIZ](https://tamyiz.pages.dev) · [Eternal Polyclinic](https://eternalpolyclinic.com) · [tamyiz.co@gmail.com](mailto:tamyiz.co@gmail.com) · [↑ Back to top](#top)
+[LinkedIn](https://www.linkedin.com/in/sahil-naseer/) · [X](https://x.com/sahilnaseer0123) · [sahilnaseer0123@gmail.com](mailto:sahilnaseer0123@gmail.com) · [TAMYIZ](https://tamyiz.pages.dev) · [Eternal Polyclinic](https://eternalpolyclinic.com) · [↑ Back to top](#top)
 
 </div>

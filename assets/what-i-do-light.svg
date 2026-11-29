@@ -20,7 +20,7 @@
     }
   </style>
   <rect x="0.5" y="0.5" width="899" height="419" rx="16" fill="url(#outer-bg)" stroke="#e2e8f0" stroke-width="1"/>
-  <rect x="20" y="20" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="20" y="20" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="1"/>
   <rect x="38" y="20" width="386" height="2.5" rx="1.25" fill="url(#top-accent)" style="animation: barPulse 4s ease-in-out 0.0s infinite alternate;"/>
   <g transform="translate(40, 36)"><rect width="28" height="28" rx="8" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1"/><circle cx="14" cy="14" r="2.2" fill="#0284c7"/><circle cx="7" cy="8" r="1.7" fill="#4f46e5"/><circle cx="21" cy="8" r="1.7" fill="#4f46e5"/><circle cx="7" cy="20" r="1.7" fill="#4f46e5"/><circle cx="21" cy="20" r="1.7" fill="#4f46e5"/><path d="M8.5 9.2 L12.5 12.5 M19.5 9.2 L15.5 12.5 M8.5 18.8 L12.5 15.5 M19.5 18.8 L15.5 15.5" stroke="#0284c7" stroke-width="1.3" stroke-linecap="round"/></g>
   <text x="78" y="56" class="h">AI &amp; Agentic Systems</text>
@@ -34,7 +34,7 @@
   <text x="59" y="155" class="body">Knowledge-base Q&amp;A with FAQ fallback</text>
   <circle cx="46" cy="174" r="3" fill="#0284c7"/>
   <text x="59" y="178" class="body">Exploring <tspan class="b">RAG</tspan>, <tspan class="b">LangGraph</tspan> &amp; <tspan class="b">MCP</tspan></text>
-  <rect x="458" y="20" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="458" y="20" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="1"/>
   <rect x="476" y="20" width="386" height="2.5" rx="1.25" fill="url(#top-accent)" style="animation: barPulse 4s ease-in-out 0.6s infinite alternate;"/>
   <g transform="translate(478, 36)"><rect width="28" height="28" rx="8" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1"/><path d="M10.5 9.5 L6 14 L10.5 18.5 M17.5 9.5 L22 14 L17.5 18.5 M15.2 8.5 L12.8 19.5" fill="none" stroke="#0284c7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
   <text x="516" y="56" class="h">Full-Stack Engineering</text>
@@ -48,7 +48,7 @@
   <text x="497" y="155" class="body">Role-based portals, bookings &amp; lab workflows</text>
   <circle cx="484" cy="174" r="3" fill="#0284c7"/>
   <text x="497" y="178" class="body">End-to-end delivery from prototype to prod</text>
-  <rect x="20" y="216" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="20" y="216" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="1"/>
   <rect x="38" y="216" width="386" height="2.5" rx="1.25" fill="url(#top-accent)" style="animation: barPulse 4s ease-in-out 1.2s infinite alternate;"/>
   <g transform="translate(40, 232)"><rect width="28" height="28" rx="8" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1"/><ellipse cx="14" cy="8.5" rx="7" ry="2.6" fill="none" stroke="#0284c7" stroke-width="1.5"/><path d="M7 8.5 V19.5 C7 21 10.1 22 14 22 C17.9 22 21 21 21 19.5 V8.5 M7 14 C7 15.5 10.1 16.5 14 16.5 C17.9 16.5 21 15.5 21 14" fill="none" stroke="#4f46e5" stroke-width="1.5"/></g>
   <text x="78" y="252" class="h">Backend &amp; Data</text>
@@ -62,7 +62,7 @@
   <text x="59" y="351" class="body">Systems &amp; algorithms in <tspan class="b">Python</tspan> &amp; <tspan class="b">C</tspan></text>
   <circle cx="46" cy="370" r="3" fill="#0284c7"/>
   <text x="59" y="374" class="body">Learning <tspan class="b">PostgreSQL</tspan> &amp; vector databases</text>
-  <rect x="458" y="216" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="458" y="216" width="422" height="184" rx="12" fill="#ffffff" fill-opacity="0.96" stroke="#e2e8f0" stroke-width="1"/>
   <rect x="476" y="216" width="386" height="2.5" rx="1.25" fill="url(#top-accent)" style="animation: barPulse 4s ease-in-out 1.8s infinite alternate;"/>
   <g transform="translate(478, 232)"><rect width="28" height="28" rx="8" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1"/><path d="M15.2 6.5 L8.5 15 H14 L12.8 21.5 L19.5 13 H14 Z" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linejoin="round"/></g>
   <text x="516" y="252" class="h">Edge &amp; Deployment</text>

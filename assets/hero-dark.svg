@@ -68,7 +68,6 @@
     <circle class="orb-a" cx="190" cy="40" r="190" fill="url(#orb1)"/>
     <circle class="orb-b" cx="830" cy="180" r="210" fill="url(#orb2)"/>
 
-    <!-- Subtle right-side circuit traces with animated energy packets -->
     <g fill="none" stroke="#283548" stroke-width="1.2" opacity="0.38">
       <path id="trace1" d="M 710 175 L 785 175 L 812 148 L 935 148"/>
       <path id="trace2" d="M 750 112 L 830 112 L 856 86 L 945 86"/>
@@ -86,19 +85,16 @@
     <circle cx="935" cy="148" r="2.5" fill="#38bdf8" opacity="0.6"/>
     <circle cx="945" cy="86" r="2.5" fill="#6366f1" opacity="0.6"/>
 
-    <!-- Top-right live status pill -->
     <rect x="806" y="23" width="144" height="30" rx="15" fill="#0b1929" stroke="#134e4a" stroke-width="1"/>
     <circle class="radar" cx="825" cy="38" r="4" fill="#34d399"/>
     <circle cx="825" cy="38" r="4" fill="#34d399"/>
     <text x="838" y="42" class="status-txt">SHIPPING LIVE</text>
 
-    <!-- Main hero typography -->
     <text x="44" y="54" class="eyebrow">// FORWARD DEPLOYED ENGINEER · CO-FOUNDER @ TAMYIZ</text>
     <text x="44" y="114" class="hero-name" fill="url(#name-grad)">SAHIL NASEER</text>
     <text x="44" y="156" class="tagline"><tspan class="prompt">~$ </tspan>building AI agents, full-stack systems &amp; edge infrastructure</text>
     <rect class="cursor" x="598" y="142" width="9" height="17" rx="1.5"/>
 
-    <!-- Bottom animated accent line -->
     <rect x="0" y="211" width="985" height="4" fill="url(#bar-grad)">
       <animate attributeName="opacity" values="0.65;1;0.65" dur="4s" repeatCount="indefinite"/>
     </rect>
