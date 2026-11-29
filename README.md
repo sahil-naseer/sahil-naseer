@@ -1,55 +1,26 @@
-<img src="assets/blue/hero-animated.svg" width="100%" alt="Sahil Naseer. Aspiring Forward Deployed Engineer. I build AI systems, ship full-stack products, connect the tools in between, deploy, then improve.">
+<div align="center">
 
-I build and deploy software that solves real-world problems, combining AI engineering, full-stack development, automation and cloud infrastructure. I'm a co-founder of [TAMYIZ](https://tamyiz.pages.dev), working toward becoming a Forward Deployed Engineer.
+<img src="assets/anime/greeting.svg" width="100%" alt="Hello, I am Sahil">
 
-## Selected work
+<img src="assets/anime/hero.svg" width="100%" alt="Sahil Naseer, aspiring Forward Deployed Engineer. I build AI systems and ship them.">
 
-<a href="https://eternalpolyclinic.com"><img src="assets/blue/clinic.svg" width="100%" alt="Eternal Polyclinic: booking and records for a real clinic"></a>
+## Hey there!
 
-Patients request a slot without an account. Staff manage appointments, patients and lab reports behind role-based logins.
+I'm Sahil, an aspiring Forward Deployed Engineer.<br>
+I build AI and full-stack systems, connect the tools in between, and deploy them.
 
-*Next.js, TypeScript, Cloudflare Pages Functions, D1, KV*<br>[Code](https://github.com/sahil-naseer/eternal-polyclinic) · [Live](https://eternalpolyclinic.com)
+## Languages and tools
 
-<a href="https://tamyiz.pages.dev"><img src="assets/blue/tamyiz.svg" width="100%" alt="TAMYIZ: e-books, verified payments, private links"></a>
+<img src="assets/anime/tools.svg" width="100%" alt="Used in projects: TypeScript, JavaScript, Python, SQL, C, React, Next.js, Tailwind CSS, FastAPI, Cloudflare Workers, KV, D1, Gemini API, Google ADK, SQLite, Git, GitHub Actions. Learning now: RAG, LangGraph, MCP, PostgreSQL, Docker, Linux.">
 
-E-book shop for a company I co-founded. The server sets every price, verifies payment signatures, and delivers private signed downloads.
+## Statistics
 
-*JavaScript, Vite, Cloudflare Pages Functions, KV, Razorpay, Brevo*<br>[Code](https://github.com/sahil-naseer/tamyiz) · [Live](https://tamyiz.pages.dev)
+<img src="assets/anime/stats.svg" width="100%" alt="As of 29 November 2026: 369 contributions in the last year, 330 commits, 35 merged pull requests, 6 public repositories. JavaScript 44%, TypeScript 38%, Python 17%, C 1%.">
 
-<a href="https://khala-ai-agents.pages.dev"><img src="assets/blue/khala.svg" width="100%" alt="Khala AI Agents: support answers from your own content"></a>
+<img src="assets/anime/activity.svg" width="100%" alt="Contributions from 30 October to 29 November 2026">
 
-Embeddable support assistant, running on TAMYIZ. It reads the live catalogue and falls back to FAQs when the model is unavailable.
+## Thank you for the visit!
 
-*Node.js, Web Components, Gemini API, Cloudflare Pages Functions*<br>[Code](https://github.com/sahil-naseer/khala-ai-agents) · [Live](https://khala-ai-agents.pages.dev)
+<img src="assets/anime/closing.svg" width="100%" alt="Thank you for visiting. Let's build something useful.">
 
-<a href="https://github.com/sahil-naseer/tamyiz-multi-agent-system"><img src="assets/blue/agents.svg" width="100%" alt="Multi-agent system prototype: agents that ask before they act"></a>
-
-Exploring how specialist agents are routed, how tenants stay separate, and how people approve actions before they run. A prototype, not deployed.
-
-*Python, FastAPI, Google ADK, SQLite*<br>[Code](https://github.com/sahil-naseer/tamyiz-multi-agent-system)
-
-## Toolkit
-
-<img src="assets/blue/toolkit.svg" width="100%" alt="Scrolling list of the tools in the table below">
-
-<details>
-<summary>Read as a table</summary>
-
-| | Used in projects | Currently learning |
-| :-- | :-- | :-- |
-| **Languages** | TypeScript, JavaScript, Python, SQL, C | |
-| **Frontend** | React, Next.js, Tailwind CSS, HTML, CSS | |
-| **Backend** | REST APIs, authentication, webhooks, FastAPI | |
-| **AI** | Gemini API, tool calling, Google ADK | RAG, embeddings, LangGraph, MCP |
-| **Data** | Cloudflare KV, D1, SQLite | PostgreSQL, vector databases |
-| **Infrastructure** | Cloudflare Pages and Workers, Git, GitHub Actions | Docker, Linux |
-
-</details>
-
-## How I work
-
-Understand the problem. Engineer the solution. Integrate the systems. Deploy it. Improve it.
-
-## Contact
-
-[TAMYIZ](https://tamyiz.pages.dev) · [tamyiz.co@gmail.com](mailto:tamyiz.co@gmail.com)
+</div>
