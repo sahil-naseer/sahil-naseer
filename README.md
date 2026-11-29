@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <p align="center">
-  <img src="assets/night-delivery.svg" width="100%" alt="Night Delivery — Sahil Naseer Isometric Diorama" />
+  <img src="assets/sahil-district.svg" width="100%" alt="Sahil Naseer — Night Shift District: TAMYIZ, Eternal Clinic, Khala AI" />
 </p>
 
 <p align="center">
@@ -25,23 +25,23 @@ Aspiring **Forward Deployed Engineer** and co-founder of **[TAMYIZ](https://tamy
 ### Selected Work
 
 - **[Eternal Polyclinic](https://github.com/sahil-naseer/eternal-polyclinic)** — [Live ↗](https://eternalpolyclinic.com)<br/>
-  Booking, reception, and lab report system for a real multi-specialty clinic with role-based staff portals.<br/>
+  Production clinic booking, reception, and lab report system with PBKDF2-authenticated staff portals and mobile-verified, expiring PDF report links.<br/>
   <sub>Next.js 16 · TypeScript · Tailwind CSS 4 · Cloudflare Pages Functions · D1 · KV</sub>
 
 - **[TAMYIZ](https://github.com/sahil-naseer/tamyiz)** — [Live ↗](https://tamyiz.pages.dev)<br/>
-  Digital storefront for a company I co-founded, featuring server-verified Razorpay payments and private signed downloads.<br/>
+  Zero-framework e-book storefront for a company I co-founded, with server-set pricing, verified Razorpay payments, and signed private downloads.<br/>
   <sub>JavaScript · Vite · Cloudflare Pages Functions · KV · Razorpay</sub>
 
 - **[Khala AI Agents](https://github.com/sahil-naseer/khala-ai-agents)** — [Live ↗](https://khala-ai-agents.pages.dev)<br/>
-  Embeddable Shadow DOM AI support widget backed by per-client knowledge bases, live catalogues, and graceful FAQ fallback.<br/>
+  Embeddable Shadow DOM support assistant running live on TAMYIZ as Vee, with multi-model Gemini fallback and per-client knowledge bases.<br/>
   <sub>Web Components · JavaScript · Gemini API · Cloudflare Pages</sub>
 
 - **[TAMYIZ Multi-Agent System](https://github.com/sahil-naseer/tamyiz-multi-agent-system)** — *Prototype*<br/>
-  10 specialist Google ADK agents with multi-tenant SQLite isolation, 4-tier RBAC, and human-in-the-loop approvals.<br/>
+  10 specialist Google ADK agents behind a FastAPI server with tenant-scoped SQLite isolation, 4-tier RBAC, and human-in-the-loop approvals.<br/>
   <sub>Python · FastAPI · Google ADK · Gemini · SQLite</sub>
 
 - **[LeetCode in C](https://github.com/sahil-naseer/leetcode-c)**<br/>
-  16 classic array and string problems in readable C11, explained with Big-O complexity and tested.<br/>
+  16 classic array and string problems in readable C11, explained with Big-O complexity and an automated test runner.<br/>
   <sub>C11 · Algorithms · Data Structures</sub>
 
 ---
@@ -76,7 +76,7 @@ Aspiring **Forward Deployed Engineer** and co-founder of **[TAMYIZ](https://tamy
 ### Activity
 
 <p align="center">
-  <img src="assets/night-skyline.svg" width="100%" alt="Night Shift — Last 30 Days Contribution Skyline" />
+  <img src="assets/sahil-telemetry.svg" width="100%" alt="Night Shift — 30-Day Activity Skyline and Activity Overview Radar" />
 </p>
 
 <p align="center">
