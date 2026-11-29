@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1000&color=E8D38A&center=true&vCenter=true&width=760&height=28&lines=Shipping+Eternal+Polyclinic+%C2%B7+Next.js+16+%2B+Cloudflare+D1%2FKV;Running+Khala+AI+Agents+(Vee)+live+on+TAMYIZ;Architecting+10-agent+Google+ADK+systems+with+4-tier+RBAC;Understand+%C2%B7+Engineer+%C2%B7+Integrate+%C2%B7+Deploy+%C2%B7+Improve" alt="Currently shipping" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1000&color=E8D38A&center=true&vCenter=true&width=760&height=28&lines=Shipping+Eternal+Polyclinic+%C2%B7+Next.js+16+%2B+Cloudflare+D1%2FKV;Running+Khala+AI+Agents+(Vee)+live+on+TAMYIZ;Prototyping+10-agent+Google+ADK+workflows+with+4-tier+RBAC;Understand+%C2%B7+Engineer+%C2%B7+Integrate+%C2%B7+Deploy+%C2%B7+Improve" alt="Currently shipping" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ---
 
-Aspiring **Forward Deployed Engineer** and co-founder of **[TAMYIZ](https://tamyiz.pages.dev)** based in Sopore, Jammu & Kashmir. I build and deploy **AI and full-stack systems**, connect the tools in between, and ship software that solves real-world problems.
+Co-founder & technical lead at **[TAMYIZ](https://tamyiz.pages.dev)** based in Sopore, Jammu & Kashmir. I build and deploy **AI and full-stack workflow systems** for real businesses — connecting the tools in between and turning repeatable work into products.
 
 ---
 
@@ -40,10 +40,6 @@ Aspiring **Forward Deployed Engineer** and co-founder of **[TAMYIZ](https://tamy
   10 specialist Google ADK agents behind a FastAPI server with tenant-scoped SQLite isolation, 4-tier RBAC, and human-in-the-loop approvals.<br/>
   <sub>Python · FastAPI · Google ADK · Gemini · SQLite</sub>
 
-- **[LeetCode in C](https://github.com/sahil-naseer/leetcode-c)**<br/>
-  16 classic array and string problems in readable C11, explained with Big-O complexity and an automated test runner.<br/>
-  <sub>C11 · Algorithms · Data Structures</sub>
-
 ---
 
 ### Craft & Stack
@@ -52,21 +48,21 @@ Aspiring **Forward Deployed Engineer** and co-founder of **[TAMYIZ](https://tamy
   <tr>
     <td width="50%" valign="top">
       <b>AI &amp; Agentic Systems</b><br/>
-      Gemini API · Google ADK · Tool Calling · RAG · LangGraph · MCP
+      Gemini API · Google ADK · Tool Calling · Prompt Engineering · Guardrails &amp; RBAC
     </td>
     <td width="50%" valign="top">
       <b>Full-Stack Engineering</b><br/>
-      TypeScript · JavaScript · Next.js · React · Vite · Tailwind CSS · Web Components
+      TypeScript · JavaScript · Next.js 16 · React · Vite · Tailwind CSS · Web Components
     </td>
   </tr>
   <tr>
     <td valign="top">
       <b>Backend &amp; Data</b><br/>
-      Python · FastAPI · Node.js · C · SQLite · Cloudflare D1 &amp; KV · PostgreSQL
+      Python · FastAPI · Node.js · SQLite · Cloudflare D1 &amp; KV
     </td>
     <td valign="top">
       <b>Edge &amp; Deployment</b><br/>
-      Cloudflare Pages &amp; Workers · Git · GitHub Actions · Docker · Linux
+      Cloudflare Pages &amp; Functions · Razorpay · Webhooks · Git · node:test
     </td>
   </tr>
 </table>
