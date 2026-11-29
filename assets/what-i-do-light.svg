@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="What I do">
+  <style>
+    .h { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 17.5px; font-weight: 700; fill: #1f2328; }
+    .body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #1f2328; }
+    .b { font-weight: 700; fill: #1f2328; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="399" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <line x1="450" y1="22" x2="450" y2="378" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="24" y1="200" x2="876" y2="200" stroke="#d0d7de" stroke-width="1"/>
+  <text x="225" y="38" text-anchor="middle" class="h">AI &amp; Agentic Systems</text>
+  <line x1="110" y1="49" x2="340" y2="49" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="32" cy="70" r="3" fill="#0066ff"/>
+  <text x="46" y="74" class="body">Embeddable AI widgets (<tspan class="b">Gemini API</tspan>, tool calling)</text>
+  <circle cx="32" cy="94" r="3" fill="#0066ff"/>
+  <text x="46" y="98" class="body">Multi-agent routing with <tspan class="b">Google ADK</tspan></text>
+  <circle cx="32" cy="118" r="3" fill="#0066ff"/>
+  <text x="46" y="122" class="body">Tenant isolation &amp; human-in-the-loop approvals</text>
+  <circle cx="32" cy="142" r="3" fill="#0066ff"/>
+  <text x="46" y="146" class="body">Knowledge-base Q&amp;A with FAQ fallback</text>
+  <circle cx="32" cy="166" r="3" fill="#0066ff"/>
+  <text x="46" y="170" class="body">Exploring <tspan class="b">RAG</tspan>, <tspan class="b">LangGraph</tspan> &amp; <tspan class="b">MCP</tspan></text>
+  <text x="675" y="38" text-anchor="middle" class="h">Full-Stack Engineering</text>
+  <line x1="560" y1="49" x2="790" y2="49" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="482" cy="70" r="3" fill="#0066ff"/>
+  <text x="496" y="74" class="body">Production apps in <tspan class="b">Next.js</tspan>, <tspan class="b">React</tspan> &amp; <tspan class="b">TypeScript</tspan></text>
+  <circle cx="482" cy="94" r="3" fill="#0066ff"/>
+  <text x="496" y="98" class="body">Fast UIs with <tspan class="b">Vite</tspan>, <tspan class="b">Tailwind CSS</tspan> &amp; Web Components</text>
+  <circle cx="482" cy="118" r="3" fill="#0066ff"/>
+  <text x="496" y="122" class="body">E-commerce with verified <tspan class="b">Razorpay</tspan> payments</text>
+  <circle cx="482" cy="142" r="3" fill="#0066ff"/>
+  <text x="496" y="146" class="body">Role-based portals, bookings &amp; lab workflows</text>
+  <circle cx="482" cy="166" r="3" fill="#0066ff"/>
+  <text x="496" y="170" class="body">End-to-end delivery from prototype to prod</text>
+  <text x="225" y="238" text-anchor="middle" class="h">Backend &amp; Data</text>
+  <line x1="110" y1="249" x2="340" y2="249" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="32" cy="270" r="3" fill="#0066ff"/>
+  <text x="46" y="274" class="body">APIs, auth &amp; webhooks in <tspan class="b">FastAPI</tspan> &amp; <tspan class="b">Node.js</tspan></text>
+  <circle cx="32" cy="294" r="3" fill="#0066ff"/>
+  <text x="46" y="298" class="body">Edge storage with <tspan class="b">Cloudflare D1</tspan>, <tspan class="b">KV</tspan> &amp; <tspan class="b">SQLite</tspan></text>
+  <circle cx="32" cy="318" r="3" fill="#0066ff"/>
+  <text x="46" y="322" class="body">Signed private downloads &amp; server pricing</text>
+  <circle cx="32" cy="342" r="3" fill="#0066ff"/>
+  <text x="46" y="346" class="body">Systems &amp; algorithm fundamentals in <tspan class="b">Python</tspan> &amp; <tspan class="b">C</tspan></text>
+  <circle cx="32" cy="366" r="3" fill="#0066ff"/>
+  <text x="46" y="370" class="body">Learning <tspan class="b">PostgreSQL</tspan> &amp; vector databases</text>
+  <text x="675" y="238" text-anchor="middle" class="h">Edge &amp; Deployment</text>
+  <line x1="560" y1="249" x2="790" y2="249" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="482" cy="270" r="3" fill="#0066ff"/>
+  <text x="496" y="274" class="body">Edge hosting on <tspan class="b">Cloudflare Pages &amp; Workers</tspan></text>
+  <circle cx="482" cy="294" r="3" fill="#0066ff"/>
+  <text x="496" y="298" class="body">Version control &amp; CI via <tspan class="b">Git</tspan> &amp; <tspan class="b">GitHub Actions</tspan></text>
+  <circle cx="482" cy="318" r="3" fill="#0066ff"/>
+  <text x="496" y="322" class="body">Forward-deployed workflow: scope, ship, iterate</text>
+  <circle cx="482" cy="342" r="3" fill="#0066ff"/>
+  <text x="496" y="346" class="body">Production debugging &amp; live client systems</text>
+  <circle cx="482" cy="366" r="3" fill="#0066ff"/>
+  <text x="496" y="370" class="body">Learning <tspan class="b">Docker</tspan> &amp; <tspan class="b">Linux</tspan> operations</text>
+</svg>

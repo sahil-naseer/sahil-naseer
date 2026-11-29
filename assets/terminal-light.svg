@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="450" viewBox="0 0 985 450" role="img" aria-label="Sahil Naseer terminal profile">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 14.5px; }
+    .title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 12.5px; fill: #57606a; }
+    .ascii { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 14px; fill: #0066ff; font-weight: 700; }
+    .name { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 15px; fill: #1f2328; font-weight: 700; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 13.5px; fill: #57606a; }
+    .heading { fill: #1f2328; font-weight: 700; }
+    .key { fill: #953800; font-weight: 600; }
+    .val { fill: #0a3069; }
+    .muted { fill: #8c959f; }
+    text, tspan { white-space: pre; }
+  </style>
+  <rect x="0.5" y="0.5" width="984" height="449" rx="15" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="26" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="22" r="6" fill="#27c93f"/>
+  <text x="86" y="26.5" class="title">sahil@github: ~/README.md</text>
+  <line x1="1" y1="42" x2="984" y2="42" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="275" y1="54" x2="275" y2="428" stroke="#d0d7de" stroke-width="1"/>
+
+  <text class="ascii">
+    <tspan x="138" y="138" text-anchor="middle">███████╗ ███╗   ██╗</tspan>
+    <tspan x="138" y="159" text-anchor="middle">██╔════╝ ████╗  ██║</tspan>
+    <tspan x="138" y="180" text-anchor="middle">███████╗ ██╔██╗ ██║</tspan>
+    <tspan x="138" y="201" text-anchor="middle">╚════██║ ██║╚██╗██║</tspan>
+    <tspan x="138" y="222" text-anchor="middle">███████║ ██║ ╚████║</tspan>
+    <tspan x="138" y="243" text-anchor="middle">╚══════╝ ╚═╝  ╚═══╝</tspan>
+  </text>
+  <text x="138" y="284" text-anchor="middle" class="name">sahil naseer</text>
+  <text x="138" y="304" text-anchor="middle" class="sub">────────────────────</text>
+  <text x="138" y="326" text-anchor="middle" class="sub">Aspiring FDE</text>
+  <text x="138" y="348" text-anchor="middle" class="sub">Co-Founder @ TAMYIZ</text>
+
+  <g class="mono">
+  <text x="298" y="66" class="heading">- sahil-naseer ────────────────────────────────────────────────────</text>
+  <text x="298" y="88"><tspan class="muted">. </tspan><tspan class="key">Role</tspan><tspan class="muted">: ........ </tspan><tspan class="val">Aspiring Forward Deployed Engineer</tspan></text>
+  <text x="298" y="109"><tspan class="muted">. </tspan><tspan class="key">Host</tspan><tspan class="muted">: ........ </tspan><tspan class="val">Co-Founder @ TAMYIZ · BCA AI/ML</tspan></text>
+  <text x="298" y="130"><tspan class="muted">. </tspan><tspan class="key">Location</tspan><tspan class="muted">: .... </tspan><tspan class="val">Sopore, Jammu &amp; Kashmir</tspan></text>
+  <text x="298" y="151"><tspan class="muted">. </tspan><tspan class="key">Focus.AI</tspan><tspan class="muted">: .... </tspan><tspan class="val">Agents, Gemini API, Google ADK, RAG, MCP</tspan></text>
+  <text x="298" y="172"><tspan class="muted">. </tspan><tspan class="key">Focus.Web</tspan><tspan class="muted">: ... </tspan><tspan class="val">Next.js, TypeScript, FastAPI, Cloudflare</tspan></text>
+  <text x="298" y="193"><tspan class="muted">. </tspan><tspan class="key">Languages</tspan><tspan class="muted">: ... </tspan><tspan class="val">TypeScript, JavaScript, Python, SQL, C</tspan></text>
+  <text x="298" y="214"><tspan class="muted">. </tspan><tspan class="key">Infra</tspan><tspan class="muted">: ....... </tspan><tspan class="val">Pages, Workers, D1, KV, Docker, Git</tspan></text>
+  <text x="298" y="247" class="heading">- Contact ─────────────────────────────────────────────────────────</text>
+  <text x="298" y="269"><tspan class="muted">. </tspan><tspan class="key">Website</tspan><tspan class="muted">: ..... </tspan><tspan class="val">tamyiz.pages.dev</tspan></text>
+  <text x="298" y="290"><tspan class="muted">. </tspan><tspan class="key">Clinic</tspan><tspan class="muted">: ...... </tspan><tspan class="val">eternalpolyclinic.com</tspan></text>
+  <text x="298" y="311"><tspan class="muted">. </tspan><tspan class="key">Email</tspan><tspan class="muted">: ....... </tspan><tspan class="val">tamyiz.co@gmail.com</tspan></text>
+  <text x="298" y="344" class="heading">- GitHub Stats ────────────────────────────────────────────────────</text>
+  <text x="298" y="366"><tspan class="muted">. </tspan><tspan class="key">Repos</tspan><tspan class="muted">: ....... </tspan><tspan class="val">6 public (9 total) · 3 stars</tspan></text>
+  <text x="298" y="387"><tspan class="muted">. </tspan><tspan class="key">Activity</tspan><tspan class="muted">: .... </tspan><tspan class="val">370 contributions · 331 commits · 32 PRs</tspan></text>
+  <text x="298" y="408"><tspan class="muted">. </tspan><tspan class="key">Top Langs</tspan><tspan class="muted">: ... </tspan><tspan class="val">JS 44% · TS 38% · Python 17% · C 1%</tspan></text>
+  </g>
+</svg>
