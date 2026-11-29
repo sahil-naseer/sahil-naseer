@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="Sahil Naseer. Aspiring Forward Deployed Engineer. I build AI systems, ship full-stack products, connect the tools in between, deploy, then improve.">
+<img src="assets/hero-animated.svg" width="100%" alt="Sahil Naseer. Aspiring Forward Deployed Engineer. I build AI systems, ship full-stack products, connect the tools in between, deploy, then improve.">
 
-I build and deploy software that solves real-world problems, combining AI engineering, full-stack development, automation and cloud infrastructure. I'm a BCA AI/ML student, co-founder of [TAMYIZ](https://tamyiz.pages.dev), and working toward becoming a Forward Deployed Engineer.
+I build and deploy software that solves real-world problems, combining AI engineering, full-stack development, automation and cloud infrastructure. I'm the co-founder of [TAMYIZ](https://tamyiz.pages.dev), working toward becoming a Forward Deployed Engineer.
 
 ## Selected work
 
