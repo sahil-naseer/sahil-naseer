@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="230" viewBox="0 0 470 230" role="img" aria-label="Khala AI Agents: Embeddable support assistant, live on TAMYIZ as Vee, with Gemini fallback and per-client knowledge.">
+<style>
+  .f{fill:#161b22;stroke:#30363d;stroke-width:1}
+  .fd{fill:none;stroke:#d4b46a;stroke-width:1.2;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 1.6s cubic-bezier(.77,0,.18,1) forwards,fade 1s ease 1.8s forwards}
+  .lb{font:500 11px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;letter-spacing:2px;fill:#d4b46a;opacity:0;animation:up .6s cubic-bezier(.2,.8,.2,1) .2s both}
+  .t{font:700 24px -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;letter-spacing:-.01em;fill:#f0f6fc;opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) .35s both}
+  .d{font:400 14px -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;fill:#8b949e;opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) .55s both}
+  .chip text{font:500 11.5px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;fill:#8b949e}
+  .chip{opacity:0;animation:up .6s cubic-bezier(.2,.8,.2,1) .8s both}
+  .ecg{stroke-dasharray:240;stroke-dashoffset:240;animation:ecg 3.2s cubic-bezier(.77,0,.18,1) .6s infinite}
+  .pg{animation:settle 1.1s cubic-bezier(.2,.8,.2,1) .5s both}
+  .pg0{--r:-9deg;--x:-12px} .pg2{--r:9deg;--x:12px} .pg1{--r:0deg;--x:0px;animation:settle 1.1s cubic-bezier(.2,.8,.2,1) .5s both,float 4s ease-in-out 1.8s infinite}
+  .b2{opacity:0;animation:up .6s cubic-bezier(.2,.8,.2,1) .7s both}
+  .td{animation:hop 1.2s ease-in-out infinite} .td1{animation-delay:.15s} .td2{animation-delay:.3s}
+  .node{opacity:0;animation:pop .5s cubic-bezier(.2,.8,.2,1) both}
+  .edge{stroke-dasharray:120;stroke-dashoffset:120;animation:draw .7s cubic-bezier(.77,0,.18,1) both}
+  .pulse{opacity:0;animation:ring 2.6s ease-out 1.6s infinite}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes fade{to{stroke-opacity:.0}}
+  @keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes ecg{0%{stroke-dashoffset:240}55%{stroke-dashoffset:0;opacity:1}85%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:240;opacity:0}}
+  @keyframes settle{from{transform:translateX(0) rotate(0)}to{transform:translateX(var(--x)) rotate(var(--r))}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  @keyframes hop{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-4px)}}
+  @keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+  @keyframes ring{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
+</style>
+<rect class="f" x=".5" y=".5" width="469" height="229" rx="12"/>
+<rect class="fd" x=".5" y=".5" width="469" height="229" rx="12"/>
+<text class="lb" x="24" y="38">AI · LIVE</text>
+<text class="t" x="24" y="72">Khala AI Agents</text>
+<text class="d" x="24" y="104">Embeddable support assistant, live on TAMYIZ</text><text class="d" x="24" y="125">as Vee, with Gemini fallback and per-client</text><text class="d" x="24" y="146">knowledge.</text>
+<g class="chip"><rect x="24" y="184" width="113" height="24" rx="12" fill="#21262d"/><text x="81" y="200" text-anchor="middle">Web Components</text></g><g class="chip"><rect x="145.39999999999998" y="184" width="57" height="24" rx="12" fill="#21262d"/><text x="174" y="200" text-anchor="middle">Gemini</text></g><g class="chip"><rect x="209.99999999999997" y="184" width="85" height="24" rx="12" fill="#21262d"/><text x="252" y="200" text-anchor="middle">Cloudflare</text></g>
+<g><rect x="330" y="30" width="90" height="34" rx="12" fill="none" stroke="#6e7681" stroke-width="1.5"/><rect class="b2" x="350" y="70" width="90" height="30" rx="12" fill="none" stroke="#d4b46a" stroke-width="1.5"/><circle class="td td0" cx="380" cy="85" r="3" fill="#d4b46a"/><circle class="td td1" cx="392" cy="85" r="3" fill="#d4b46a"/><circle class="td td2" cx="404" cy="85" r="3" fill="#d4b46a"/></g>
+</svg>
