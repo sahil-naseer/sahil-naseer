@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="About Sahil Naseer">
+<style>
+  .frame{fill:#f6f8fa;stroke:#d1d9e0;stroke-width:1}
+  .bar{fill:none;stroke:#d1d9e0;stroke-width:1}
+  .dot{fill:#d1d9e0}
+  .title{font:500 12px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;fill:#818b98;letter-spacing:1px}
+  .cmd{font:500 14px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;fill:#1f2328}
+  .p{fill:#9a7b2f}
+  .typed{animation:type .7s steps(22,end) .3s both}
+  .k{font:500 14px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;fill:#9a7b2f}
+  .v{font:400 14px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;fill:#1f2328}
+  .row{opacity:0;animation:row .5s cubic-bezier(.2,.8,.2,1) both}
+  .cur{fill:#9a7b2f;animation:blink 1.1s steps(1) 3.14s infinite;opacity:0}
+  .draw{stroke-dasharray:2600;stroke-dashoffset:2600;animation:draw 1.4s cubic-bezier(.77,0,.18,1) forwards}
+  @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+  @keyframes row{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+  @keyframes blink{0%{opacity:1}50%{opacity:0}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
+</style>
+<rect class="frame draw" x="1" y="1" width="958" height="328" rx="12"/>
+<line class="bar" x1="1" y1="38" x2="959" y2="38"/>
+<circle class="dot" cx="24" cy="20" r="5"/><circle class="dot" cx="42" cy="20" r="5"/><circle class="dot" cx="60" cy="20" r="5"/>
+<text class="title" x="480.0" y="24" text-anchor="middle">sahil@github: ~</text>
+<g class="typed"><text class="cmd" x="40" y="66"><tspan class="p">❯</tspan> whoami --verbose</text></g>
+<g class="row" style="animation-delay:0.90s"><text class="k" x="40" y="92">name</text><text class="v" x="150" y="92">Sahil Naseer</text></g><g class="row" style="animation-delay:1.22s"><text class="k" x="40" y="122">role</text><text class="v" x="150" y="122">AI + full-stack engineer, co-founder of TAMYIZ</text></g><g class="row" style="animation-delay:1.54s"><text class="k" x="40" y="152">base</text><text class="v" x="150" y="152">Sopore, Kashmir</text></g><g class="row" style="animation-delay:1.86s"><text class="k" x="40" y="182">ships</text><text class="v" x="150" y="182">Clinic platforms · e-commerce · AI support agents</text></g><g class="row" style="animation-delay:2.18s"><text class="k" x="40" y="212">stack</text><text class="v" x="150" y="212">TypeScript · Next.js · Python · FastAPI · Cloudflare</text></g><g class="row" style="animation-delay:2.50s"><text class="k" x="40" y="242">now</text><text class="v" x="150" y="242">Multi-agent systems with Google ADK and Gemini</text></g><g class="row" style="animation-delay:2.82s"><text class="k" x="40" y="272">motto</text><text class="v" x="150" y="272">Understand · Engineer · Integrate · Deploy · Improve</text></g>
+<text class="cmd" x="40" y="302"><tspan class="p">❯</tspan></text>
+<rect class="cur" x="58" y="289" width="9" height="17"/>
+</svg>
